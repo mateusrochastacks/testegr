@@ -1,2 +1,2 @@
 console.log("quem nasceu primeiro? ovo ou galinha")
-console.log("?")
+console.log("galinha")
